@@ -1,0 +1,104 @@
+
+Cat20.png
+size: 572,520
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Heart
+  rotate: false
+  xy: 442, 3
+  size: 127, 103
+  orig: 129, 105
+  offset: 1, 1
+  index: -1
+Mouth_Sad
+  rotate: false
+  xy: 495, 304
+  size: 75, 36
+  orig: 75, 37
+  offset: 0, 1
+  index: -1
+Shadow
+  rotate: true
+  xy: 493, 134
+  size: 116, 27
+  orig: 118, 28
+  offset: 1, 1
+  index: -1
+Tear_2
+  rotate: false
+  xy: 536, 375
+  size: 28, 14
+  orig: 28, 14
+  offset: 0, 0
+  index: -1
+White_Cat/Body
+  rotate: false
+  xy: 2, 95
+  size: 350, 423
+  orig: 433, 466
+  offset: 43, 33
+  index: -1
+White_Cat/Eye
+  rotate: true
+  xy: 433, 108
+  size: 142, 58
+  orig: 142, 58
+  offset: 0, 0
+  index: -1
+White_Cat/Eye_2
+  rotate: true
+  xy: 536, 391
+  size: 127, 29
+  orig: 127, 29
+  offset: 0, 0
+  index: -1
+White_Cat/Eyebrow_Sad
+  rotate: true
+  xy: 522, 191
+  size: 111, 23
+  orig: 111, 23
+  offset: 0, 0
+  index: -1
+White_Cat/Hair
+  rotate: true
+  xy: 431, 252
+  size: 266, 62
+  orig: 266, 62
+  offset: 0, 0
+  index: -1
+White_Cat/Leg
+  rotate: false
+  xy: 354, 84
+  size: 77, 153
+  orig: 77, 153
+  offset: 0, 0
+  index: -1
+White_Cat/Leg_Stand
+  rotate: true
+  xy: 284, 2
+  size: 80, 156
+  orig: 80, 156
+  offset: 0, 0
+  index: -1
+White_Cat/Tail_3
+  rotate: false
+  xy: 2, 3
+  size: 280, 90
+  orig: 280, 91
+  offset: 0, 0
+  index: -1
+White_Cat/saihong
+  rotate: true
+  xy: 495, 342
+  size: 176, 39
+  orig: 176, 39
+  offset: 0, 0
+  index: -1
+sheng1
+  rotate: true
+  xy: 354, 239
+  size: 279, 75
+  orig: 279, 75
+  offset: 0, 0
+  index: -1

@@ -59,7 +59,7 @@ window.NCDLSChooseResources = async function ({base, supported, downloadAll}) {
     activeWorker = null, lastMessage = 0, checkingDownload = false, firstDownload = null;
   const supported =
     isSecureContext && "serviceWorker" in navigator && "caches" in window;
-  const mib = (size) => (size / 1024 / 1024).toFixed(1) + " MB";
+  const mib = (size) => (size / 1024 / 1024).toFixed(1) + " MiB";
   function display(text, ready = false) {
     state.textContent = text;
     state.dataset.ready = String(ready);
@@ -241,7 +241,7 @@ window.NCDLSChooseResources = async function ({base, supported, downloadAll}) {
           (data.phase === "reuse"
             ? `正在检查已保存的资源（${data.files}/${data.totalFiles}），可复用的文件不会重复下载…`
             : data.phase === "download"
-              ? `下载${transfer?.path?.startsWith("runtime/") ? "游戏运行文件" : data.totalPacks ? `资源包 ${data.completedPacks}/${data.totalPacks}` : "更新文件"} · 已接收 ${mib(data.receivedBytes)} · 已保存 ${progress.value}%（${data.files}/${data.totalFiles}）`
+              ? `下载${transfer?.path?.startsWith("runtime/") ? "游戏运行文件" : data.totalPacks ? `资源包 ${data.completedPacks}/${data.totalPacks}` : "更新文件"} · 已接收 ${mib(data.receivedBytes)} · 已保存 ${progress.value}% · ${mib(data.bytes)} / ${mib(data.totalBytes)}（${data.files}/${data.totalFiles}）`
               : `正在保存 ${progress.value}% · ${mib(data.bytes)} / ${mib(data.totalBytes)}（${data.files}/${data.totalFiles}）`) + waiting,
         );
         firstDownload?.notify({text:state.textContent,percent:progress.value});

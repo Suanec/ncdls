@@ -1,0 +1,125 @@
+
+Cat19.png
+size: 964,424
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+Heart
+  rotate: false
+  xy: 697, 9
+  size: 127, 103
+  orig: 129, 105
+  offset: 1, 1
+  index: -1
+Mouth_Sad
+  rotate: true
+  xy: 925, 25
+  size: 75, 36
+  orig: 75, 37
+  offset: 0, 1
+  index: -1
+Shadow
+  rotate: false
+  xy: 383, 3
+  size: 116, 27
+  orig: 118, 28
+  offset: 1, 1
+  index: -1
+Tear_2
+  rotate: true
+  xy: 501, 2
+  size: 28, 14
+  orig: 28, 14
+  offset: 0, 0
+  index: -1
+White_Cat/Body
+  rotate: true
+  xy: 384, 114
+  size: 308, 365
+  orig: 433, 466
+  offset: 67, 33
+  index: -1
+White_Cat/Eye
+  rotate: true
+  xy: 892, 102
+  size: 142, 58
+  orig: 142, 58
+  offset: 0, 0
+  index: -1
+White_Cat/Eye_2
+  rotate: true
+  xy: 933, 295
+  size: 127, 29
+  orig: 127, 29
+  offset: 0, 0
+  index: -1
+White_Cat/Eyebrow_Sad
+  rotate: false
+  xy: 542, 10
+  size: 111, 23
+  orig: 111, 23
+  offset: 0, 0
+  index: -1
+White_Cat/Hair
+  rotate: true
+  xy: 828, 156
+  size: 266, 62
+  orig: 266, 62
+  offset: 0, 0
+  index: -1
+White_Cat/L_Ear
+  rotate: false
+  xy: 284, 7
+  size: 97, 93
+  orig: 307, 466
+  offset: 185, 313
+  index: -1
+White_Cat/Leg
+  rotate: true
+  xy: 542, 35
+  size: 77, 153
+  orig: 77, 153
+  offset: 0, 0
+  index: -1
+White_Cat/Leg_Stand
+  rotate: true
+  xy: 384, 32
+  size: 80, 156
+  orig: 80, 156
+  offset: 0, 0
+  index: -1
+White_Cat/R_Ear
+  rotate: false
+  xy: 826, 7
+  size: 97, 93
+  orig: 307, 466
+  offset: 23, 308
+  index: -1
+White_Cat/Tail_3
+  rotate: false
+  xy: 2, 10
+  size: 280, 90
+  orig: 280, 91
+  offset: 0, 0
+  index: -1
+White_Cat/maozi
+  rotate: false
+  xy: 2, 102
+  size: 380, 320
+  orig: 380, 320
+  offset: 0, 0
+  index: -1
+White_Cat/saihong
+  rotate: true
+  xy: 892, 246
+  size: 176, 39
+  orig: 176, 39
+  offset: 0, 0
+  index: -1
+sheng1
+  rotate: true
+  xy: 751, 143
+  size: 279, 75
+  orig: 279, 75
+  offset: 0, 0
+  index: -1

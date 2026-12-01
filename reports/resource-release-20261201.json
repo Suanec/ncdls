@@ -1,0 +1,17 @@
+{
+  "resourceRelease": "20261201.1",
+  "gameRelease": "20261126.2",
+  "previousMobileVersion": "94194446fb89e664f34c",
+  "mobileVersion": "7dba3652faea3aee868c",
+  "addedFiles": 513,
+  "changedExistingFiles": [
+    "index.html",
+    "mobile.js"
+  ],
+  "offlineFiles": 2414,
+  "offlinePacks": 25,
+  "totalBytes": 53395560,
+  "runtimeUnchanged": true,
+  "checks": "build:mobile and check:mobile passed; all added resource bytes match downloaded originals",
+  "deployment": "pending"
+}
