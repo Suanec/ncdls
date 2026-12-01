@@ -13,5 +13,19 @@
   "totalBytes": 53395560,
   "runtimeUnchanged": true,
   "checks": "build:mobile and check:mobile passed; all added resource bytes match downloaded originals",
-  "deployment": "pending"
+  "deployment": "success",
+  "commit": "0ad17697c2790ef6f4723afe2ea53509fcbe495d",
+  "workflowRun": "https://github.com/Suanec/ncdls/actions/runs/46627102235",
+  "liveVerification": {
+    "manifestVersion": "7dba3652faea3aee868c",
+    "verifiedPaths": [
+      "index.html",
+      "mobile.js",
+      "scripts.json",
+      "res/dls_cat/cat/Cat10.png",
+      "res/other/nuochedajulong/bullet/Assets/Game_Tex/effect_cloud_2x2.png",
+      "res/other/nuochedajulong/bullet/Item_Missile.lh"
+    ],
+    "manifestExactMatch": true
+  }
 }
